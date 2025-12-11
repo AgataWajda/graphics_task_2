@@ -1,4 +1,4 @@
-# 📸 Image Quality Analysis & Enhancement
+# Image Quality Analysis & Enhancement
 
 This Python project is designed to analyze the exposure and quality of a remote image using histogram metrics and automatically enhance images identified as defective using Adaptive Histogram Equalization (CLAHE).
 
